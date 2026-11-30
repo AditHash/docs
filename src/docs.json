@@ -258,6 +258,7 @@
                         "pages": [
                           "langsmith/python/managed-deep-agents-overview",
                           "langsmith/python/managed-deep-agents-quickstart",
+                          "langsmith/python/managed-deep-agents-export-from-fleet",
                           "langsmith/python/managed-deep-agents-project-structure",
                           "langsmith/python/managed-deep-agents-migrate"
                         ]
@@ -873,6 +874,7 @@
                         "pages": [
                           "langsmith/javascript/managed-deep-agents-overview",
                           "langsmith/javascript/managed-deep-agents-quickstart",
+                          "langsmith/javascript/managed-deep-agents-export-from-fleet",
                           "langsmith/javascript/managed-deep-agents-project-structure",
                           "langsmith/javascript/managed-deep-agents-migrate"
                         ]
@@ -3318,6 +3320,10 @@
     {
       "source": "/langsmith/managed-deep-agents-migrate",
       "destination": "/langsmith/python/managed-deep-agents-migrate"
+    },
+    {
+      "source": "/langsmith/managed-deep-agents-export-from-fleet",
+      "destination": "/langsmith/python/managed-deep-agents-export-from-fleet"
     },
     {
       "source": "/langsmith/managed-deep-agents-quickstart",
